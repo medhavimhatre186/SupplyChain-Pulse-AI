@@ -1,0 +1,1493 @@
+Product Card Id,Order Region,Total_Quantity,Total_Orders
+1004.0,Caribbean,263,229
+1004.0,Central America,842,741
+1004.0,Eastern Asia,239,213
+1004.0,Northern Europe,322,275
+1004.0,Oceania,209,188
+1004.0,South America,432,374
+1004.0,South Asia,167,145
+1004.0,Southeast Asia,307,271
+1004.0,Southern Europe,279,248
+1004.0,Western Europe,910,812
+1014.0,Canada,4,1
+1014.0,Central Africa,42,11
+1014.0,East Africa,35,9
+1014.0,Eastern Europe,40,11
+1014.0,North Africa,19,6
+1014.0,Northern Europe,849,236
+1014.0,South Asia,1,1
+1014.0,Southern Africa,8,2
+1014.0,Southern Europe,943,268
+1014.0,West Africa,33,9
+1014.0,West Asia,55,13
+1014.0,Western Europe,2334,700
+1059.0,Northern Europe,7,7
+1059.0,Southern Europe,9,9
+1059.0,Western Europe,24,24
+1073.0,Canada,92,82
+1073.0,Caribbean,744,670
+1073.0,Central Africa,147,129
+1073.0,Central America,2571,2258
+1073.0,Central Asia,41,40
+1073.0,East Africa,176,155
+1073.0,East of USA,651,573
+1073.0,Eastern Asia,255,225
+1073.0,Eastern Europe,322,290
+1073.0,North Africa,307,273
+1073.0,Northern Europe,462,407
+1073.0,Oceania,461,406
+1073.0,South America,1388,1224
+1073.0,South Asia,373,333
+1073.0,South of  USA ,362,328
+1073.0,Southeast Asia,341,302
+1073.0,Southern Africa,95,85
+1073.0,Southern Europe,456,413
+1073.0,US Center ,488,428
+1073.0,West Africa,336,301
+1073.0,West Asia,533,469
+1073.0,West of USA ,727,644
+1073.0,Western Europe,1365,1192
+116.0,Canada,1,1
+116.0,Caribbean,41,12
+116.0,Central Africa,4,1
+116.0,Central America,96,32
+116.0,Central Asia,5,1
+116.0,East Africa,5,1
+116.0,East of USA,20,8
+116.0,Eastern Asia,27,10
+116.0,Eastern Europe,20,7
+116.0,North Africa,11,4
+116.0,Northern Europe,30,9
+116.0,Oceania,30,10
+116.0,South America,64,20
+116.0,South Asia,9,5
+116.0,South of  USA ,7,4
+116.0,Southeast Asia,26,8
+116.0,Southern Africa,2,1
+116.0,Southern Europe,14,7
+116.0,US Center ,40,10
+116.0,West Africa,18,6
+116.0,West Asia,25,8
+116.0,West of USA ,27,8
+116.0,Western Europe,58,16
+127.0,Northern Europe,4,4
+127.0,Southern Europe,3,3
+127.0,Western Europe,20,18
+134.0,Canada,5,1
+134.0,Caribbean,27,11
+134.0,Central Africa,12,4
+134.0,Central America,131,45
+134.0,East Africa,4,2
+134.0,East of USA,40,13
+134.0,Eastern Asia,21,8
+134.0,Eastern Europe,12,5
+134.0,North Africa,20,7
+134.0,Northern Europe,22,10
+134.0,Oceania,40,17
+134.0,South America,62,20
+134.0,South Asia,40,13
+134.0,South of  USA ,39,14
+134.0,Southeast Asia,55,22
+134.0,Southern Africa,6,2
+134.0,Southern Europe,28,9
+134.0,US Center ,38,15
+134.0,West Africa,13,5
+134.0,West Asia,45,13
+134.0,West of USA ,41,12
+134.0,Western Europe,100,30
+1346.0,Eastern Asia,12,12
+1346.0,Northern Europe,33,33
+1346.0,Oceania,18,18
+1346.0,South Asia,7,7
+1346.0,Southeast Asia,19,19
+1346.0,Southern Europe,29,29
+1346.0,Western Europe,125,125
+1347.0,Eastern Asia,29,29
+1347.0,Northern Europe,15,15
+1347.0,Oceania,15,15
+1347.0,South Asia,9,9
+1347.0,Southeast Asia,24,24
+1347.0,Southern Europe,20,20
+1347.0,Western Europe,26,26
+1348.0,Eastern Asia,17,17
+1348.0,Northern Europe,15,15
+1348.0,Oceania,34,34
+1348.0,South Asia,13,13
+1348.0,Southeast Asia,19,19
+1348.0,Southern Europe,20,20
+1348.0,Western Europe,48,48
+1349.0,Northern Europe,78,78
+1349.0,Oceania,1,1
+1349.0,South Asia,3,3
+1349.0,Southeast Asia,4,4
+1349.0,Southern Europe,81,81
+1349.0,Western Europe,208,208
+135.0,Canada,2,1
+135.0,Caribbean,57,18
+135.0,Central Africa,18,6
+135.0,Central America,122,43
+135.0,East Africa,9,2
+135.0,East of USA,35,12
+135.0,Eastern Asia,25,8
+135.0,Eastern Europe,25,8
+135.0,North Africa,13,4
+135.0,Northern Europe,24,7
+135.0,Oceania,53,20
+135.0,South America,84,30
+135.0,South Asia,50,13
+135.0,South of  USA ,24,8
+135.0,Southeast Asia,45,19
+135.0,Southern Europe,38,15
+135.0,US Center ,41,16
+135.0,West Africa,29,10
+135.0,West Asia,38,17
+135.0,West of USA ,45,16
+135.0,Western Europe,106,34
+1350.0,Eastern Asia,15,15
+1350.0,Northern Europe,61,61
+1350.0,Oceania,11,11
+1350.0,South Asia,14,14
+1350.0,Southeast Asia,47,47
+1350.0,Southern Europe,63,63
+1350.0,Western Europe,196,196
+1351.0,Eastern Asia,22,22
+1351.0,Northern Europe,51,51
+1351.0,Oceania,9,9
+1351.0,South Asia,9,9
+1351.0,Southeast Asia,22,22
+1351.0,Southern Europe,37,37
+1351.0,Western Europe,144,144
+1352.0,Eastern Asia,13,13
+1352.0,Northern Europe,37,37
+1352.0,Oceania,17,17
+1352.0,South Asia,24,24
+1352.0,Southeast Asia,32,32
+1352.0,Southern Europe,48,48
+1352.0,Western Europe,99,99
+1353.0,Eastern Asia,44,44
+1353.0,Northern Europe,38,38
+1353.0,Oceania,32,32
+1353.0,South Asia,44,44
+1353.0,Southeast Asia,45,45
+1353.0,Southern Europe,27,27
+1353.0,Western Europe,80,80
+1354.0,Eastern Asia,45,45
+1354.0,Northern Europe,39,39
+1354.0,Oceania,60,60
+1354.0,South Asia,30,30
+1354.0,Southeast Asia,47,47
+1354.0,Southern Europe,21,21
+1354.0,Western Europe,75,75
+1355.0,Eastern Asia,95,95
+1355.0,Oceania,68,68
+1355.0,South Asia,59,59
+1355.0,Southeast Asia,77,77
+1356.0,Eastern Asia,50,50
+1356.0,Oceania,57,57
+1356.0,South Asia,51,51
+1356.0,Southeast Asia,67,67
+1357.0,Eastern Asia,28,28
+1357.0,Oceania,39,39
+1357.0,South Asia,25,25
+1357.0,Southeast Asia,38,38
+1358.0,Eastern Asia,55,55
+1358.0,Oceania,73,73
+1358.0,South Asia,59,59
+1358.0,Southeast Asia,55,55
+1359.0,Eastern Asia,93,93
+1359.0,Oceania,85,85
+1359.0,South Asia,47,47
+1359.0,Southeast Asia,86,86
+1360.0,Eastern Asia,81,81
+1360.0,Oceania,89,89
+1360.0,South Asia,79,79
+1360.0,Southeast Asia,108,108
+1361.0,Eastern Asia,115,115
+1361.0,Oceania,135,135
+1361.0,South Asia,80,80
+1361.0,Southeast Asia,199,199
+1362.0,Eastern Asia,118,118
+1362.0,Oceania,113,113
+1362.0,South Asia,118,118
+1362.0,Southeast Asia,151,151
+1363.0,Eastern Asia,63,63
+1363.0,Oceania,112,112
+1363.0,South Asia,89,89
+1363.0,Southeast Asia,135,135
+172.0,Canada,1,1
+172.0,Caribbean,30,9
+172.0,Central Africa,1,1
+172.0,Central America,79,29
+172.0,Central Asia,4,2
+172.0,East Africa,12,3
+172.0,East of USA,31,10
+172.0,Eastern Asia,28,8
+172.0,Eastern Europe,19,8
+172.0,North Africa,10,3
+172.0,Northern Europe,8,3
+172.0,Oceania,19,7
+172.0,South America,68,19
+172.0,South Asia,16,6
+172.0,South of  USA ,11,3
+172.0,Southeast Asia,26,9
+172.0,Southern Africa,4,1
+172.0,Southern Europe,22,7
+172.0,US Center ,7,4
+172.0,West Africa,1,1
+172.0,West Asia,23,8
+172.0,West of USA ,25,8
+172.0,Western Europe,65,24
+19.0,Caribbean,4,4
+19.0,Central America,8,8
+19.0,Northern Europe,7,7
+19.0,South America,2,2
+19.0,Southern Europe,3,3
+19.0,Western Europe,19,18
+191.0,Canada,132,41
+191.0,Caribbean,986,312
+191.0,Central Africa,177,58
+191.0,Central America,3561,1072
+191.0,Central Asia,64,25
+191.0,East Africa,244,69
+191.0,East of USA,853,257
+191.0,Eastern Asia,678,217
+191.0,Eastern Europe,449,140
+191.0,North Africa,371,123
+191.0,Northern Europe,1100,338
+191.0,Oceania,1052,329
+191.0,South America,1843,558
+191.0,South Asia,816,255
+191.0,South of  USA ,463,150
+191.0,Southeast Asia,993,287
+191.0,Southern Africa,173,51
+191.0,Southern Europe,1041,330
+191.0,US Center ,620,186
+191.0,West Africa,462,138
+191.0,West Asia,681,212
+191.0,West of USA ,959,291
+191.0,Western Europe,3230,987
+203.0,Northern Europe,4,4
+203.0,Southern Europe,2,2
+203.0,Western Europe,14,14
+208.0,Northern Europe,3,3
+208.0,Southern Europe,2,2
+208.0,Western Europe,4,4
+216.0,Caribbean,1,1
+216.0,Central America,4,4
+216.0,Northern Europe,9,9
+216.0,South America,4,4
+216.0,Southern Europe,1,1
+216.0,Western Europe,16,16
+226.0,Northern Europe,1,1
+226.0,Southern Europe,1,1
+226.0,Western Europe,3,3
+235.0,Caribbean,37,12
+235.0,Central Africa,2,1
+235.0,Central America,61,24
+235.0,East of USA,22,7
+235.0,Eastern Asia,21,9
+235.0,Eastern Europe,12,3
+235.0,North Africa,13,6
+235.0,Northern Europe,17,5
+235.0,Oceania,24,12
+235.0,South America,42,14
+235.0,South Asia,14,7
+235.0,South of  USA ,19,5
+235.0,Southeast Asia,26,11
+235.0,Southern Africa,2,1
+235.0,Southern Europe,12,3
+235.0,US Center ,21,7
+235.0,West Africa,29,7
+235.0,West Asia,23,8
+235.0,West of USA ,16,6
+235.0,Western Europe,47,17
+24.0,Caribbean,2,2
+24.0,Central America,34,9
+24.0,Northern Europe,10,4
+24.0,South America,24,6
+24.0,Southern Europe,19,6
+24.0,Western Europe,38,13
+249.0,Canada,6,2
+249.0,Caribbean,12,4
+249.0,Central Africa,10,4
+249.0,Central America,71,25
+249.0,Central Asia,7,2
+249.0,East Africa,7,3
+249.0,East of USA,30,9
+249.0,Eastern Asia,22,7
+249.0,Eastern Europe,20,5
+249.0,North Africa,10,3
+249.0,Northern Europe,13,4
+249.0,Oceania,14,4
+249.0,South America,32,8
+249.0,South Asia,20,7
+249.0,South of  USA ,12,5
+249.0,Southeast Asia,23,11
+249.0,Southern Europe,25,8
+249.0,US Center ,7,4
+249.0,West Africa,10,3
+249.0,West Asia,24,8
+249.0,West of USA ,22,7
+249.0,Western Europe,40,12
+251.0,Caribbean,12,3
+251.0,Central America,23,6
+251.0,Northern Europe,20,6
+251.0,South America,17,6
+251.0,Southern Europe,10,5
+251.0,Western Europe,32,13
+258.0,Caribbean,10,2
+258.0,Central America,25,9
+258.0,Northern Europe,13,6
+258.0,South America,18,8
+258.0,Southern Europe,15,5
+258.0,Western Europe,52,17
+273.0,Caribbean,13,5
+273.0,Central Africa,11,3
+273.0,Central America,70,20
+273.0,Central Asia,1,1
+273.0,East Africa,3,1
+273.0,East of USA,19,7
+273.0,Eastern Asia,29,10
+273.0,Eastern Europe,6,2
+273.0,North Africa,8,2
+273.0,Northern Europe,16,6
+273.0,Oceania,42,13
+273.0,South America,38,11
+273.0,South Asia,13,3
+273.0,South of  USA ,9,2
+273.0,Southeast Asia,31,11
+273.0,Southern Africa,5,1
+273.0,Southern Europe,24,6
+273.0,US Center ,16,4
+273.0,West Africa,11,3
+273.0,West Asia,18,4
+273.0,West of USA ,24,7
+273.0,Western Europe,45,14
+276.0,Caribbean,34,10
+276.0,Central Africa,4,1
+276.0,Central America,52,21
+276.0,East Africa,14,3
+276.0,East of USA,22,8
+276.0,Eastern Asia,22,6
+276.0,Eastern Europe,12,5
+276.0,North Africa,16,4
+276.0,Northern Europe,13,4
+276.0,Oceania,47,13
+276.0,South America,35,12
+276.0,South Asia,39,13
+276.0,South of  USA ,7,2
+276.0,Southeast Asia,41,15
+276.0,Southern Africa,5,2
+276.0,Southern Europe,12,4
+276.0,US Center ,20,6
+276.0,West Africa,11,4
+276.0,West Asia,32,10
+276.0,West of USA ,35,12
+276.0,Western Europe,64,23
+278.0,Canada,4,2
+278.0,Caribbean,22,8
+278.0,Central America,92,29
+278.0,East of USA,16,5
+278.0,Eastern Asia,25,9
+278.0,Eastern Europe,28,6
+278.0,North Africa,15,6
+278.0,Northern Europe,10,6
+278.0,Oceania,26,8
+278.0,South America,27,8
+278.0,South Asia,33,9
+278.0,South of  USA ,10,4
+278.0,Southeast Asia,19,8
+278.0,Southern Africa,2,1
+278.0,Southern Europe,18,7
+278.0,US Center ,16,5
+278.0,West Africa,13,4
+278.0,West Asia,10,4
+278.0,West of USA ,15,5
+278.0,Western Europe,44,16
+282.0,Canada,4,1
+282.0,Caribbean,16,7
+282.0,Central Africa,2,1
+282.0,Central America,65,23
+282.0,Central Asia,2,1
+282.0,East Africa,1,1
+282.0,East of USA,39,10
+282.0,Eastern Asia,23,7
+282.0,Eastern Europe,14,6
+282.0,North Africa,27,8
+282.0,Northern Europe,26,8
+282.0,Oceania,18,8
+282.0,South America,30,11
+282.0,South Asia,30,11
+282.0,South of  USA ,13,6
+282.0,Southeast Asia,25,8
+282.0,Southern Europe,25,6
+282.0,US Center ,34,14
+282.0,West Africa,5,1
+282.0,West Asia,9,4
+282.0,West of USA ,34,9
+282.0,Western Europe,79,28
+295.0,Central America,19,6
+295.0,Northern Europe,13,4
+295.0,South America,16,5
+295.0,Southern Europe,15,5
+295.0,Western Europe,36,13
+303.0,Northern Europe,5,5
+303.0,Southern Europe,5,5
+303.0,Western Europe,11,11
+305.0,Caribbean,3,3
+305.0,Central America,8,8
+305.0,Northern Europe,7,7
+305.0,South America,3,3
+305.0,Southern Europe,3,3
+305.0,Western Europe,15,15
+306.0,Caribbean,9,3
+306.0,Central America,43,11
+306.0,South America,11,4
+306.0,Southern Europe,5,2
+306.0,Western Europe,35,12
+311.0,Caribbean,1,1
+311.0,Central America,9,9
+311.0,Northern Europe,4,4
+311.0,South America,5,4
+311.0,Southern Europe,5,5
+311.0,Western Europe,9,9
+35.0,Central America,9,9
+35.0,Northern Europe,2,2
+35.0,South America,5,5
+35.0,Southern Europe,6,6
+35.0,Western Europe,13,13
+359.0,Caribbean,1,1
+359.0,Central America,22,7
+359.0,Northern Europe,21,5
+359.0,South America,8,5
+359.0,Southern Europe,7,3
+359.0,Western Europe,48,16
+364.0,Northern Europe,3,3
+364.0,Southern Europe,8,8
+364.0,Western Europe,15,14
+365.0,Canada,267,74
+365.0,Caribbean,2026,570
+365.0,Central Africa,398,120
+365.0,Central America,6918,1911
+365.0,Central Asia,168,46
+365.0,East Africa,470,127
+365.0,East of USA,1587,444
+365.0,Eastern Asia,1451,411
+365.0,Eastern Europe,988,266
+365.0,North Africa,774,224
+365.0,Northern Europe,2172,608
+365.0,Oceania,1979,562
+365.0,South America,3368,966
+365.0,South Asia,1632,441
+365.0,South of  USA ,1017,286
+365.0,Southeast Asia,1881,537
+365.0,Southern Africa,203,70
+365.0,Southern Europe,2186,611
+365.0,US Center ,1507,394
+365.0,West Africa,834,230
+365.0,West Asia,1457,392
+365.0,West of USA ,1969,535
+365.0,Western Europe,6336,1788
+37.0,Caribbean,27,8
+37.0,Central Africa,5,3
+37.0,Central America,65,24
+37.0,East Africa,6,3
+37.0,East of USA,21,6
+37.0,Eastern Asia,13,4
+37.0,Eastern Europe,22,6
+37.0,North Africa,3,2
+37.0,Northern Europe,4,2
+37.0,Oceania,39,13
+37.0,South America,30,10
+37.0,South Asia,16,5
+37.0,South of  USA ,14,5
+37.0,Southeast Asia,8,4
+37.0,Southern Africa,2,1
+37.0,Southern Europe,13,5
+37.0,US Center ,32,10
+37.0,West Africa,13,3
+37.0,West Asia,16,6
+37.0,West of USA ,18,9
+37.0,Western Europe,39,13
+403.0,Canada,82,70
+403.0,Caribbean,623,523
+403.0,Central Africa,131,104
+403.0,Central America,2184,1855
+403.0,Central Asia,57,51
+403.0,East Africa,164,134
+403.0,East of USA,578,480
+403.0,Eastern Asia,510,428
+403.0,Eastern Europe,303,250
+403.0,North Africa,254,208
+403.0,Northern Europe,787,661
+403.0,Oceania,694,582
+403.0,South America,1154,984
+403.0,South Asia,516,438
+403.0,South of  USA ,318,271
+403.0,Southeast Asia,588,504
+403.0,Southern Africa,102,89
+403.0,Southern Europe,729,614
+403.0,US Center ,509,430
+403.0,West Africa,271,226
+403.0,West Asia,498,425
+403.0,West of USA ,643,552
+403.0,Western Europe,2015,1693
+44.0,Caribbean,25,8
+44.0,Central Africa,8,2
+44.0,Central America,84,27
+44.0,East Africa,7,2
+44.0,East of USA,34,10
+44.0,Eastern Asia,18,6
+44.0,Eastern Europe,13,7
+44.0,North Africa,17,6
+44.0,Northern Europe,34,11
+44.0,Oceania,17,5
+44.0,South America,60,20
+44.0,South Asia,35,10
+44.0,South of  USA ,12,5
+44.0,Southeast Asia,32,11
+44.0,Southern Africa,2,1
+44.0,Southern Europe,19,8
+44.0,US Center ,23,5
+44.0,West Africa,11,4
+44.0,West Asia,12,4
+44.0,West of USA ,23,9
+44.0,Western Europe,49,15
+502.0,Canada,192,59
+502.0,Caribbean,1499,449
+502.0,Central Africa,339,101
+502.0,Central America,5920,1654
+502.0,Central Asia,127,32
+502.0,East Africa,332,99
+502.0,East of USA,1495,417
+502.0,Eastern Asia,1205,359
+502.0,Eastern Europe,818,232
+502.0,North Africa,602,181
+502.0,Northern Europe,2037,562
+502.0,Oceania,1765,506
+502.0,South America,3266,926
+502.0,South Asia,1323,374
+502.0,South of  USA ,912,267
+502.0,Southeast Asia,1615,470
+502.0,Southern Africa,227,72
+502.0,Southern Europe,1843,541
+502.0,US Center ,1291,366
+502.0,West Africa,839,238
+502.0,West Asia,1367,374
+502.0,West of USA ,1607,456
+502.0,Western Europe,5453,1559
+564.0,Canada,3,1
+564.0,Caribbean,25,7
+564.0,Central Africa,4,1
+564.0,Central America,82,31
+564.0,Central Asia,3,2
+564.0,East Africa,10,4
+564.0,East of USA,43,16
+564.0,Eastern Asia,23,7
+564.0,Eastern Europe,7,3
+564.0,Northern Europe,26,8
+564.0,Oceania,23,8
+564.0,South America,51,17
+564.0,South Asia,25,9
+564.0,South of  USA ,11,3
+564.0,Southeast Asia,48,15
+564.0,Southern Africa,4,1
+564.0,Southern Europe,7,4
+564.0,US Center ,19,5
+564.0,West Africa,18,6
+564.0,West Asia,29,9
+564.0,West of USA ,39,11
+564.0,Western Europe,45,16
+565.0,Canada,10,3
+565.0,Caribbean,40,12
+565.0,Central Africa,4,2
+565.0,Central America,81,31
+565.0,Central Asia,1,1
+565.0,East of USA,29,9
+565.0,Eastern Asia,30,8
+565.0,Eastern Europe,13,4
+565.0,North Africa,7,2
+565.0,Northern Europe,16,6
+565.0,Oceania,40,10
+565.0,South America,57,17
+565.0,South Asia,48,13
+565.0,South of  USA ,16,5
+565.0,Southeast Asia,32,8
+565.0,Southern Africa,12,2
+565.0,Southern Europe,16,5
+565.0,US Center ,22,9
+565.0,West Africa,21,7
+565.0,West Asia,16,6
+565.0,West of USA ,22,6
+565.0,Western Europe,63,20
+567.0,Canada,1,1
+567.0,Caribbean,22,7
+567.0,Central Africa,18,4
+567.0,Central America,78,26
+567.0,East Africa,3,2
+567.0,East of USA,28,10
+567.0,Eastern Asia,17,7
+567.0,Eastern Europe,8,2
+567.0,North Africa,4,2
+567.0,Northern Europe,25,8
+567.0,Oceania,8,4
+567.0,South America,42,13
+567.0,South Asia,21,6
+567.0,South of  USA ,13,4
+567.0,Southeast Asia,36,12
+567.0,Southern Africa,4,2
+567.0,Southern Europe,4,2
+567.0,US Center ,15,5
+567.0,West Africa,1,1
+567.0,West Asia,19,6
+567.0,West of USA ,38,13
+567.0,Western Europe,32,12
+572.0,Canada,1,1
+572.0,Caribbean,12,8
+572.0,Central Africa,16,4
+572.0,Central America,110,33
+572.0,East of USA,4,3
+572.0,Eastern Asia,17,6
+572.0,Eastern Europe,18,6
+572.0,North Africa,9,3
+572.0,Northern Europe,22,6
+572.0,Oceania,30,8
+572.0,South America,28,11
+572.0,South Asia,23,8
+572.0,South of  USA ,21,7
+572.0,Southeast Asia,24,10
+572.0,Southern Africa,2,1
+572.0,Southern Europe,22,7
+572.0,US Center ,28,8
+572.0,West Africa,2,1
+572.0,West Asia,27,10
+572.0,West of USA ,33,10
+572.0,Western Europe,60,18
+58.0,Northern Europe,5,4
+58.0,Southern Europe,6,6
+58.0,Western Europe,10,10
+60.0,Northern Europe,1,1
+60.0,Western Europe,4,4
+607.0,Caribbean,5,5
+607.0,Central America,9,9
+607.0,Northern Europe,8,7
+607.0,South America,5,5
+607.0,Southern Europe,6,5
+607.0,Western Europe,10,10
+61.0,Southern Europe,3,3
+61.0,Western Europe,10,10
+625.0,Caribbean,2,2
+625.0,Central America,12,12
+625.0,Northern Europe,6,6
+625.0,South America,11,10
+625.0,Southern Europe,2,2
+625.0,Western Europe,13,13
+627.0,Canada,99,30
+627.0,Caribbean,905,278
+627.0,Central Africa,212,64
+627.0,Central America,3252,994
+627.0,Central Asia,53,13
+627.0,East Africa,161,48
+627.0,East of USA,802,249
+627.0,Eastern Asia,619,195
+627.0,Eastern Europe,356,120
+627.0,North Africa,293,91
+627.0,Northern Europe,786,251
+627.0,Oceania,881,268
+627.0,South America,1549,472
+627.0,South Asia,761,227
+627.0,South of  USA ,382,130
+627.0,Southeast Asia,819,254
+627.0,Southern Africa,114,37
+627.0,Southern Europe,855,272
+627.0,US Center ,577,181
+627.0,West Africa,388,122
+627.0,West Asia,572,197
+627.0,West of USA ,865,257
+627.0,Western Europe,2862,889
+642.0,Canada,1,1
+642.0,Caribbean,26,7
+642.0,Central Africa,12,3
+642.0,Central America,88,28
+642.0,Central Asia,8,3
+642.0,East Africa,4,1
+642.0,East of USA,30,12
+642.0,Eastern Asia,33,11
+642.0,Eastern Europe,5,1
+642.0,North Africa,8,3
+642.0,Northern Europe,17,5
+642.0,Oceania,38,15
+642.0,South America,68,18
+642.0,South Asia,16,7
+642.0,South of  USA ,14,4
+642.0,Southeast Asia,13,4
+642.0,Southern Africa,1,1
+642.0,Southern Europe,3,2
+642.0,US Center ,22,9
+642.0,West Africa,13,3
+642.0,West Asia,25,8
+642.0,West of USA ,34,11
+642.0,Western Europe,53,17
+646.0,Caribbean,6,2
+646.0,Central America,48,18
+646.0,Northern Europe,17,6
+646.0,South America,22,6
+646.0,Southern Europe,31,11
+646.0,Western Europe,83,27
+647.0,Caribbean,4,4
+647.0,Central America,16,16
+647.0,Northern Europe,6,6
+647.0,South America,14,13
+647.0,Southern Europe,10,10
+647.0,Western Europe,20,20
+652.0,Caribbean,3,3
+652.0,Central America,15,15
+652.0,Northern Europe,7,7
+652.0,South America,9,9
+652.0,Southern Europe,8,8
+652.0,Western Europe,16,16
+666.0,Caribbean,4,4
+666.0,Central America,16,16
+666.0,Northern Europe,12,12
+666.0,South America,11,11
+666.0,Southern Europe,8,8
+666.0,Western Europe,34,34
+671.0,Caribbean,5,5
+671.0,Central America,15,15
+671.0,Northern Europe,6,6
+671.0,South America,7,7
+671.0,Southern Europe,6,6
+671.0,Western Europe,26,26
+677.0,Caribbean,13,5
+677.0,Central America,30,13
+677.0,Northern Europe,18,6
+677.0,South America,29,9
+677.0,Southern Europe,23,7
+677.0,Western Europe,80,23
+691.0,Caribbean,4,2
+691.0,Central America,29,12
+691.0,Northern Europe,20,6
+691.0,South America,14,6
+691.0,Southern Europe,17,7
+691.0,Western Europe,61,20
+703.0,Canada,4,2
+703.0,Caribbean,57,20
+703.0,Central Africa,6,2
+703.0,Central America,123,46
+703.0,Central Asia,4,1
+703.0,East Africa,11,4
+703.0,East of USA,66,22
+703.0,Eastern Asia,30,12
+703.0,Eastern Europe,17,6
+703.0,North Africa,31,10
+703.0,Northern Europe,21,6
+703.0,Oceania,41,16
+703.0,South America,43,16
+703.0,South Asia,38,14
+703.0,South of  USA ,17,5
+703.0,Southeast Asia,49,15
+703.0,Southern Africa,7,2
+703.0,Southern Europe,34,14
+703.0,US Center ,36,12
+703.0,West Africa,38,12
+703.0,West Asia,35,12
+703.0,West of USA ,56,15
+703.0,Western Europe,123,39
+705.0,Caribbean,3,3
+705.0,Central America,15,15
+705.0,Northern Europe,11,11
+705.0,South America,9,9
+705.0,Southern Europe,9,9
+705.0,Western Europe,23,23
+715.0,Caribbean,2,2
+715.0,Central America,14,14
+715.0,Northern Europe,13,13
+715.0,South America,9,9
+715.0,Southern Europe,4,4
+715.0,Western Europe,26,26
+724.0,Caribbean,2,1
+724.0,Central America,36,14
+724.0,Northern Europe,42,12
+724.0,South America,34,10
+724.0,Southern Europe,16,4
+724.0,Western Europe,97,32
+725.0,Caribbean,2,2
+725.0,Central America,21,21
+725.0,Northern Europe,5,5
+725.0,South America,10,10
+725.0,Southern Europe,4,4
+725.0,Western Europe,34,34
+728.0,Canada,10,3
+728.0,Caribbean,46,17
+728.0,Central Africa,21,7
+728.0,Central America,176,59
+728.0,East Africa,6,2
+728.0,East of USA,67,17
+728.0,Eastern Asia,34,11
+728.0,Eastern Europe,7,4
+728.0,North Africa,25,8
+728.0,Northern Europe,20,7
+728.0,Oceania,30,9
+728.0,South America,67,24
+728.0,South Asia,67,19
+728.0,South of  USA ,32,11
+728.0,Southeast Asia,30,11
+728.0,Southern Africa,5,2
+728.0,Southern Europe,62,18
+728.0,US Center ,39,14
+728.0,West Africa,21,8
+728.0,West Asia,39,13
+728.0,West of USA ,42,16
+728.0,Western Europe,100,29
+730.0,Caribbean,9,3
+730.0,Central America,42,14
+730.0,Northern Europe,26,11
+730.0,South America,43,12
+730.0,Southern Europe,28,8
+730.0,Western Europe,47,17
+743.0,Caribbean,1,1
+743.0,Central America,14,14
+743.0,Northern Europe,4,4
+743.0,South America,10,10
+743.0,Southern Europe,10,10
+743.0,Western Europe,22,22
+768.0,Northern Europe,11,11
+768.0,Southern Europe,5,5
+768.0,Western Europe,18,18
+771.0,Canada,9,3
+771.0,Caribbean,39,11
+771.0,Central Africa,2,1
+771.0,Central America,133,41
+771.0,Central Asia,8,2
+771.0,East Africa,2,1
+771.0,East of USA,28,9
+771.0,Eastern Asia,41,14
+771.0,Eastern Europe,21,11
+771.0,North Africa,11,4
+771.0,Northern Europe,26,8
+771.0,Oceania,74,22
+771.0,South America,90,29
+771.0,South Asia,42,17
+771.0,South of  USA ,37,12
+771.0,Southeast Asia,40,11
+771.0,Southern Africa,9,4
+771.0,Southern Europe,23,7
+771.0,US Center ,42,14
+771.0,West Africa,24,9
+771.0,West Asia,43,17
+771.0,West of USA ,52,16
+771.0,Western Europe,71,21
+773.0,Caribbean,2,2
+773.0,Central America,14,14
+773.0,Northern Europe,6,6
+773.0,South America,7,7
+773.0,Southern Europe,5,5
+773.0,Western Europe,20,20
+775.0,Canada,8,2
+775.0,Caribbean,56,17
+775.0,Central Africa,2,1
+775.0,Central America,130,42
+775.0,Central Asia,5,1
+775.0,East Africa,6,3
+775.0,East of USA,35,11
+775.0,Eastern Asia,61,19
+775.0,Eastern Europe,20,5
+775.0,North Africa,17,6
+775.0,Northern Europe,18,7
+775.0,Oceania,41,15
+775.0,South America,114,32
+775.0,South Asia,38,14
+775.0,South of  USA ,12,3
+775.0,Southeast Asia,30,9
+775.0,Southern Europe,15,5
+775.0,US Center ,46,13
+775.0,West Africa,38,13
+775.0,West Asia,39,15
+775.0,West of USA ,62,21
+775.0,Western Europe,95,30
+777.0,Caribbean,17,7
+777.0,Central America,35,12
+777.0,Northern Europe,25,7
+777.0,South America,31,11
+777.0,Southern Europe,44,13
+777.0,Western Europe,56,19
+778.0,Caribbean,63,19
+778.0,Central Africa,13,5
+778.0,Central America,115,35
+778.0,Central Asia,1,1
+778.0,East Africa,10,4
+778.0,East of USA,38,10
+778.0,Eastern Asia,49,16
+778.0,Eastern Europe,18,7
+778.0,North Africa,15,5
+778.0,Northern Europe,43,15
+778.0,Oceania,42,14
+778.0,South America,74,26
+778.0,South Asia,68,22
+778.0,South of  USA ,30,7
+778.0,Southeast Asia,34,14
+778.0,Southern Africa,11,3
+778.0,Southern Europe,32,11
+778.0,US Center ,22,8
+778.0,West Africa,19,6
+778.0,West Asia,24,7
+778.0,West of USA ,47,20
+778.0,Western Europe,77,23
+78.0,Central America,28,12
+78.0,Northern Europe,15,7
+78.0,South America,9,3
+78.0,Southern Europe,17,4
+78.0,Western Europe,23,8
+786.0,Caribbean,2,2
+786.0,Central America,15,15
+786.0,Northern Europe,12,12
+786.0,South America,9,9
+786.0,Southern Europe,5,5
+786.0,Western Europe,22,22
+792.0,Canada,7,3
+792.0,Caribbean,26,11
+792.0,Central Africa,13,3
+792.0,Central America,125,41
+792.0,Central Asia,2,2
+792.0,East Africa,8,2
+792.0,East of USA,34,10
+792.0,Eastern Asia,22,8
+792.0,Eastern Europe,26,8
+792.0,North Africa,34,11
+792.0,Northern Europe,22,7
+792.0,Oceania,60,20
+792.0,South America,96,28
+792.0,South Asia,26,11
+792.0,South of  USA ,20,8
+792.0,Southeast Asia,59,18
+792.0,Southern Africa,12,4
+792.0,Southern Europe,41,12
+792.0,US Center ,55,17
+792.0,West Africa,22,5
+792.0,West Asia,37,12
+792.0,West of USA ,31,12
+792.0,Western Europe,86,29
+793.0,Canada,17,4
+793.0,Caribbean,52,16
+793.0,Central Africa,1,1
+793.0,Central America,148,54
+793.0,East of USA,33,13
+793.0,Eastern Asia,60,18
+793.0,Eastern Europe,27,6
+793.0,North Africa,8,4
+793.0,Northern Europe,15,8
+793.0,Oceania,47,18
+793.0,South America,60,20
+793.0,South Asia,23,10
+793.0,South of  USA ,26,9
+793.0,Southeast Asia,43,17
+793.0,Southern Africa,8,3
+793.0,Southern Europe,42,13
+793.0,US Center ,45,15
+793.0,West Africa,26,10
+793.0,West Asia,33,14
+793.0,West of USA ,67,22
+793.0,Western Europe,107,35
+797.0,Caribbean,31,9
+797.0,Central Africa,5,3
+797.0,Central America,132,43
+797.0,East Africa,5,1
+797.0,East of USA,30,9
+797.0,Eastern Asia,30,13
+797.0,Eastern Europe,9,4
+797.0,North Africa,4,1
+797.0,Northern Europe,16,6
+797.0,Oceania,44,13
+797.0,South America,67,22
+797.0,South Asia,22,7
+797.0,South of  USA ,16,4
+797.0,Southeast Asia,11,3
+797.0,Southern Europe,45,14
+797.0,US Center ,22,6
+797.0,West Africa,14,4
+797.0,West Asia,22,8
+797.0,West of USA ,18,5
+797.0,Western Europe,89,30
+804.0,Canada,1,1
+804.0,Caribbean,33,11
+804.0,Central Africa,5,2
+804.0,Central America,78,25
+804.0,East Africa,9,4
+804.0,East of USA,20,5
+804.0,Eastern Asia,40,10
+804.0,Eastern Europe,10,4
+804.0,North Africa,14,3
+804.0,Northern Europe,7,2
+804.0,Oceania,37,11
+804.0,South America,37,12
+804.0,South Asia,50,13
+804.0,South of  USA ,10,3
+804.0,Southeast Asia,35,9
+804.0,Southern Europe,29,9
+804.0,US Center ,15,5
+804.0,West Africa,17,6
+804.0,West Asia,8,4
+804.0,West of USA ,19,7
+804.0,Western Europe,47,15
+810.0,Caribbean,17,5
+810.0,Central Africa,5,2
+810.0,Central America,48,17
+810.0,East Africa,11,3
+810.0,East of USA,16,8
+810.0,Eastern Asia,18,6
+810.0,Eastern Europe,25,11
+810.0,North Africa,5,2
+810.0,Northern Europe,8,4
+810.0,Oceania,32,11
+810.0,South America,58,15
+810.0,South Asia,25,9
+810.0,South of  USA ,11,4
+810.0,Southeast Asia,16,6
+810.0,Southern Africa,6,2
+810.0,Southern Europe,25,8
+810.0,US Center ,27,10
+810.0,West Africa,6,3
+810.0,West Asia,20,7
+810.0,West of USA ,15,4
+810.0,Western Europe,55,17
+818.0,Canada,9,4
+818.0,Caribbean,33,10
+818.0,Central Africa,4,1
+818.0,Central America,84,27
+818.0,East Africa,3,2
+818.0,East of USA,21,7
+818.0,Eastern Asia,8,4
+818.0,Eastern Europe,21,6
+818.0,North Africa,2,1
+818.0,Northern Europe,25,9
+818.0,Oceania,33,12
+818.0,South America,31,10
+818.0,South Asia,13,6
+818.0,South of  USA ,24,6
+818.0,Southeast Asia,20,6
+818.0,Southern Africa,15,4
+818.0,Southern Europe,25,9
+818.0,US Center ,29,10
+818.0,West Africa,12,3
+818.0,West Asia,25,8
+818.0,West of USA ,16,5
+818.0,Western Europe,34,14
+821.0,Caribbean,33,9
+821.0,Central Africa,3,1
+821.0,Central America,78,26
+821.0,Central Asia,5,2
+821.0,East Africa,11,4
+821.0,East of USA,18,7
+821.0,Eastern Asia,22,7
+821.0,Eastern Europe,12,3
+821.0,North Africa,5,2
+821.0,Northern Europe,14,5
+821.0,Oceania,18,8
+821.0,South America,47,19
+821.0,South Asia,18,6
+821.0,South of  USA ,14,5
+821.0,Southeast Asia,28,10
+821.0,Southern Africa,4,1
+821.0,Southern Europe,20,7
+821.0,US Center ,35,13
+821.0,West Africa,14,5
+821.0,West Asia,7,4
+821.0,West of USA ,46,16
+821.0,Western Europe,60,16
+822.0,Canada,5,2
+822.0,Caribbean,8,3
+822.0,Central Africa,14,4
+822.0,Central America,82,28
+822.0,Central Asia,2,1
+822.0,East Africa,13,4
+822.0,East of USA,19,5
+822.0,Eastern Asia,23,7
+822.0,Eastern Europe,6,3
+822.0,North Africa,20,5
+822.0,Northern Europe,16,6
+822.0,Oceania,5,2
+822.0,South America,53,16
+822.0,South Asia,25,7
+822.0,South of  USA ,14,5
+822.0,Southeast Asia,22,8
+822.0,Southern Africa,5,1
+822.0,Southern Europe,6,2
+822.0,US Center ,13,4
+822.0,West Africa,13,3
+822.0,West Asia,21,7
+822.0,West of USA ,16,6
+822.0,Western Europe,57,18
+823.0,Canada,5,1
+823.0,Caribbean,25,7
+823.0,Central Africa,2,1
+823.0,Central America,93,30
+823.0,Central Asia,4,1
+823.0,East of USA,20,6
+823.0,Eastern Asia,21,8
+823.0,Eastern Europe,14,3
+823.0,North Africa,15,4
+823.0,Northern Europe,18,7
+823.0,Oceania,20,10
+823.0,South America,46,16
+823.0,South Asia,32,10
+823.0,South of  USA ,19,7
+823.0,Southeast Asia,37,13
+823.0,Southern Africa,6,3
+823.0,Southern Europe,19,5
+823.0,US Center ,16,8
+823.0,West Africa,10,2
+823.0,West Asia,45,12
+823.0,West of USA ,34,9
+823.0,Western Europe,41,13
+825.0,Canada,6,2
+825.0,Caribbean,26,8
+825.0,Central Africa,2,2
+825.0,Central America,59,18
+825.0,Central Asia,2,1
+825.0,East of USA,34,10
+825.0,Eastern Asia,17,5
+825.0,Eastern Europe,13,5
+825.0,North Africa,10,2
+825.0,Northern Europe,15,7
+825.0,Oceania,16,6
+825.0,South America,37,12
+825.0,South Asia,29,11
+825.0,South of  USA ,14,4
+825.0,Southeast Asia,40,13
+825.0,Southern Africa,4,2
+825.0,Southern Europe,17,4
+825.0,US Center ,13,4
+825.0,West Africa,2,2
+825.0,West Asia,21,8
+825.0,West of USA ,18,6
+825.0,Western Europe,53,16
+828.0,Caribbean,19,6
+828.0,Central America,68,25
+828.0,Central Asia,4,1
+828.0,East Africa,3,1
+828.0,East of USA,21,7
+828.0,Eastern Asia,24,7
+828.0,Eastern Europe,13,4
+828.0,North Africa,7,2
+828.0,Northern Europe,11,5
+828.0,Oceania,39,13
+828.0,South America,42,16
+828.0,South Asia,28,9
+828.0,South of  USA ,22,7
+828.0,Southeast Asia,33,12
+828.0,Southern Africa,10,2
+828.0,Southern Europe,13,5
+828.0,US Center ,15,5
+828.0,West Africa,10,4
+828.0,West Asia,13,5
+828.0,West of USA ,36,11
+828.0,Western Europe,52,17
+835.0,Canada,8,2
+835.0,Caribbean,14,7
+835.0,Central Africa,12,4
+835.0,Central America,81,28
+835.0,East Africa,10,4
+835.0,East of USA,17,6
+835.0,Eastern Asia,22,7
+835.0,Eastern Europe,21,7
+835.0,North Africa,12,4
+835.0,Northern Europe,19,6
+835.0,Oceania,27,11
+835.0,South America,20,7
+835.0,South Asia,32,9
+835.0,South of  USA ,26,9
+835.0,Southeast Asia,19,7
+835.0,Southern Africa,11,4
+835.0,Southern Europe,36,11
+835.0,US Center ,34,9
+835.0,West Africa,8,3
+835.0,West Asia,8,2
+835.0,West of USA ,27,8
+835.0,Western Europe,64,20
+845.0,Northern Europe,4,4
+845.0,Southern Europe,6,5
+845.0,Western Europe,12,12
+858.0,Caribbean,5,5
+858.0,Central America,4,4
+858.0,Northern Europe,1,1
+858.0,South America,3,3
+858.0,Southern Europe,6,6
+858.0,Western Europe,16,16
+860.0,Western Europe,6,5
+885.0,Canada,6,2
+885.0,Caribbean,10,3
+885.0,Central Africa,11,3
+885.0,Central America,70,21
+885.0,East Africa,5,1
+885.0,East of USA,29,11
+885.0,Eastern Asia,35,9
+885.0,Eastern Europe,32,8
+885.0,North Africa,27,6
+885.0,Northern Europe,8,4
+885.0,Oceania,30,13
+885.0,South America,44,14
+885.0,South Asia,52,17
+885.0,South of  USA ,18,6
+885.0,Southeast Asia,17,7
+885.0,Southern Africa,2,2
+885.0,Southern Europe,8,2
+885.0,US Center ,6,2
+885.0,West Africa,16,6
+885.0,West Asia,28,9
+885.0,West of USA ,34,11
+885.0,Western Europe,55,19
+886.0,Canada,7,2
+886.0,Caribbean,29,9
+886.0,Central Africa,10,3
+886.0,Central America,97,29
+886.0,East Africa,15,4
+886.0,East of USA,13,4
+886.0,Eastern Asia,16,7
+886.0,Eastern Europe,4,1
+886.0,Northern Europe,18,7
+886.0,Oceania,25,8
+886.0,South America,43,14
+886.0,South Asia,20,7
+886.0,South of  USA ,9,2
+886.0,Southeast Asia,35,11
+886.0,Southern Africa,9,2
+886.0,Southern Europe,38,12
+886.0,US Center ,29,9
+886.0,West Africa,4,1
+886.0,West Asia,11,4
+886.0,West of USA ,10,3
+886.0,Western Europe,42,13
+893.0,Canada,3,1
+893.0,Caribbean,20,8
+893.0,Central Africa,5,1
+893.0,Central America,89,32
+893.0,East of USA,23,7
+893.0,Eastern Asia,9,4
+893.0,Eastern Europe,17,5
+893.0,North Africa,19,5
+893.0,Northern Europe,15,5
+893.0,Oceania,37,11
+893.0,South America,52,16
+893.0,South Asia,16,5
+893.0,South of  USA ,10,3
+893.0,Southeast Asia,25,7
+893.0,Southern Africa,3,1
+893.0,Southern Europe,14,4
+893.0,US Center ,24,10
+893.0,West Africa,14,5
+893.0,West Asia,31,10
+893.0,West of USA ,17,5
+893.0,Western Europe,83,27
+897.0,Canada,2,1
+897.0,Caribbean,23,7
+897.0,Central Africa,1,1
+897.0,Central America,69,20
+897.0,Central Asia,6,2
+897.0,East Africa,2,2
+897.0,East of USA,14,5
+897.0,Eastern Asia,20,6
+897.0,Eastern Europe,9,3
+897.0,North Africa,13,4
+897.0,Northern Europe,12,4
+897.0,Oceania,31,12
+897.0,South America,43,12
+897.0,South Asia,23,7
+897.0,South of  USA ,21,5
+897.0,Southeast Asia,42,15
+897.0,Southern Africa,5,2
+897.0,Southern Europe,8,3
+897.0,US Center ,25,12
+897.0,West Africa,14,5
+897.0,West Asia,32,10
+897.0,West of USA ,49,15
+897.0,Western Europe,36,12
+905.0,Canada,4,1
+905.0,Caribbean,21,7
+905.0,Central America,93,33
+905.0,Central Asia,3,1
+905.0,East Africa,5,1
+905.0,East of USA,19,6
+905.0,Eastern Asia,15,5
+905.0,Eastern Europe,9,4
+905.0,North Africa,14,5
+905.0,Northern Europe,21,7
+905.0,Oceania,36,12
+905.0,South America,34,11
+905.0,South Asia,12,5
+905.0,South of  USA ,16,5
+905.0,Southeast Asia,33,12
+905.0,Southern Africa,5,1
+905.0,Southern Europe,25,7
+905.0,US Center ,21,7
+905.0,West Africa,16,7
+905.0,West Asia,4,2
+905.0,West of USA ,20,6
+905.0,Western Europe,63,19
+906.0,Canada,1,1
+906.0,Caribbean,25,10
+906.0,Central Africa,5,1
+906.0,Central America,56,21
+906.0,Central Asia,4,1
+906.0,East Africa,3,2
+906.0,East of USA,26,9
+906.0,Eastern Asia,13,4
+906.0,Eastern Europe,26,8
+906.0,North Africa,2,1
+906.0,Northern Europe,29,8
+906.0,Oceania,23,6
+906.0,South America,41,11
+906.0,South Asia,30,7
+906.0,South of  USA ,10,5
+906.0,Southeast Asia,16,9
+906.0,Southern Africa,5,1
+906.0,Southern Europe,25,6
+906.0,US Center ,35,12
+906.0,West Africa,12,5
+906.0,West Asia,19,8
+906.0,West of USA ,36,12
+906.0,Western Europe,50,17
+917.0,Canada,3,1
+917.0,Caribbean,33,9
+917.0,Central Africa,3,1
+917.0,Central America,88,29
+917.0,East Africa,3,1
+917.0,East of USA,41,12
+917.0,Eastern Asia,16,8
+917.0,Eastern Europe,9,2
+917.0,North Africa,2,1
+917.0,Northern Europe,19,8
+917.0,Oceania,38,11
+917.0,South America,65,20
+917.0,South Asia,36,13
+917.0,South of  USA ,9,2
+917.0,Southeast Asia,39,11
+917.0,Southern Africa,5,3
+917.0,Southern Europe,8,3
+917.0,US Center ,21,6
+917.0,West Africa,15,5
+917.0,West Asia,29,9
+917.0,West of USA ,38,12
+917.0,Western Europe,21,8
+924.0,Canada,3,1
+924.0,Caribbean,24,9
+924.0,Central Africa,5,3
+924.0,Central America,90,29
+924.0,East Africa,8,3
+924.0,East of USA,17,7
+924.0,Eastern Asia,34,9
+924.0,Eastern Europe,11,4
+924.0,North Africa,15,4
+924.0,Northern Europe,21,6
+924.0,Oceania,32,12
+924.0,South America,68,23
+924.0,South Asia,31,10
+924.0,South of  USA ,6,2
+924.0,Southeast Asia,25,9
+924.0,Southern Europe,17,6
+924.0,US Center ,24,7
+924.0,West Africa,16,3
+924.0,West Asia,27,9
+924.0,West of USA ,56,16
+924.0,Western Europe,60,17
+926.0,Canada,1,1
+926.0,Caribbean,28,9
+926.0,Central Africa,5,1
+926.0,Central America,75,26
+926.0,East Africa,8,2
+926.0,East of USA,23,8
+926.0,Eastern Asia,20,5
+926.0,Eastern Europe,9,3
+926.0,North Africa,12,5
+926.0,Northern Europe,17,5
+926.0,Oceania,44,15
+926.0,South America,38,12
+926.0,South Asia,20,5
+926.0,South of  USA ,28,10
+926.0,Southeast Asia,28,7
+926.0,Southern Africa,5,2
+926.0,Southern Europe,13,6
+926.0,US Center ,37,13
+926.0,West Africa,26,8
+926.0,West Asia,37,13
+926.0,West of USA ,14,4
+926.0,Western Europe,58,16
+93.0,Canada,5,1
+93.0,Caribbean,12,6
+93.0,Central Africa,5,1
+93.0,Central America,128,42
+93.0,East Africa,4,1
+93.0,East of USA,21,8
+93.0,Eastern Asia,28,9
+93.0,Eastern Europe,19,8
+93.0,North Africa,13,4
+93.0,Northern Europe,25,7
+93.0,Oceania,33,9
+93.0,South America,26,12
+93.0,South Asia,8,2
+93.0,South of  USA ,9,3
+93.0,Southeast Asia,21,7
+93.0,Southern Africa,2,1
+93.0,Southern Europe,13,4
+93.0,US Center ,25,8
+93.0,West Africa,16,6
+93.0,West Asia,11,5
+93.0,West of USA ,25,7
+93.0,Western Europe,29,11
+957.0,Canada,44,38
+957.0,Caribbean,404,356
+957.0,Central Africa,76,67
+957.0,Central America,1421,1292
+957.0,Central Asia,30,27
+957.0,East Africa,93,83
+957.0,East of USA,363,324
+957.0,Eastern Asia,285,250
+957.0,Eastern Europe,198,179
+957.0,North Africa,151,132
+957.0,Northern Europe,497,442
+957.0,Oceania,441,395
+957.0,South America,749,675
+957.0,South Asia,333,299
+957.0,South of  USA ,191,171
+957.0,Southeast Asia,375,332
+957.0,Southern Africa,62,56
+957.0,Southern Europe,453,397
+957.0,US Center ,278,251
+957.0,West Africa,173,155
+957.0,West Asia,282,264
+957.0,West of USA ,382,342
+957.0,Western Europe,1226,1097
+977.0,Canada,2,1
+977.0,Caribbean,30,8
+977.0,Central Africa,10,4
+977.0,Central America,97,30
+977.0,Central Asia,7,2
+977.0,East Africa,3,1
+977.0,East of USA,34,12
+977.0,Eastern Asia,19,5
+977.0,Eastern Europe,23,6
+977.0,North Africa,14,4
+977.0,Northern Europe,30,9
+977.0,Oceania,30,10
+977.0,South America,41,14
+977.0,South Asia,27,7
+977.0,South of  USA ,21,5
+977.0,Southeast Asia,28,11
+977.0,Southern Africa,5,1
+977.0,Southern Europe,22,7
+977.0,US Center ,8,2
+977.0,West Africa,15,5
+977.0,West Asia,33,11
+977.0,West of USA ,22,8
+977.0,Western Europe,43,15
+981.0,Caribbean,8,3
+981.0,Central America,22,6
+981.0,Northern Europe,17,4
+981.0,South America,17,5
+981.0,Southern Europe,13,3
+981.0,Western Europe,37,13
+982.0,Caribbean,1,1
+982.0,Central America,8,8
+982.0,Northern Europe,3,3
+982.0,South America,7,7
+982.0,Southern Europe,2,2
+982.0,Western Europe,15,15

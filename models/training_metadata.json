@@ -1,0 +1,42 @@
+{
+    "delivery_features": [
+        "Shipping Mode",
+        "Order Item Quantity",
+        "Order Item Product Price",
+        "Order Item Discount",
+        "Order Item Discount Rate",
+        "Category Name",
+        "Department Name",
+        "Market",
+        "Order Region",
+        "Order Country",
+        "Customer Country",
+        "Customer State",
+        "Customer City",
+        "Days for shipment (scheduled)",
+        "Order_Year",
+        "Order_Month",
+        "Order_Weekday"
+    ],
+    "forecast_features": [
+        "Day_of_Week",
+        "Month",
+        "Day_of_Month",
+        "Lag_1",
+        "Lag_7",
+        "Lag_14",
+        "Lag_28",
+        "Rolling_Mean_7",
+        "Rolling_Mean_14"
+    ],
+    "anomaly_features": [
+        "Daily_Demand",
+        "Previous_Day_Demand",
+        "Rolling_Average_7",
+        "Rolling_Std_7",
+        "Day_of_Week",
+        "Month"
+    ],
+    "selected_product": "365.0",
+    "target": "Late_delivery_risk"
+}
